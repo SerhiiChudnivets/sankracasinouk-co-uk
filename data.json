@@ -1,10 +1,10 @@
 {
   "name": "sankracasinouk.co.uk",
   "site_name": "Sankra Casino UK – 350% up to £8,500 + 500 Free Spins",
-  "html_head": "<link rel=\"canonical\" href=\"https://sankracasinouk.co.uk/\">\n<link rel=\"alternate\" href=\"https://sankracasinouk.co.uk/\" hreflang=\"x-default\">\n<style>.content-wrapper a{color:#EBCC75 !important;}</style>",
+  "html_head": "<meta name=\"google-site-verification\" content=\"pvEs0_7fvrpi52iTlkSf_3L1INLc1USr-AI2Ne5C8Fc\" />\n<link rel=\"canonical\" href=\"https://sankracasinouk.co.uk/\">\n<link rel=\"alternate\" href=\"https://sankracasinouk.co.uk/\" hreflang=\"x-default\">\n<style>.content-wrapper a{color:#EBCC75 !important;}</style>",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -288,8 +288,8 @@
     }
   ],
   "url": "sankracasinouk.co.uk",
-  "_generated_at": "2026-12-03T16:29:41.073Z",
+  "_generated_at": "2026-12-03T16:37:47.076Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-03T16:29:41.978Z",
-  "_deploy_trigger": "z4e85v"
+  "_last_deploy": "2026-12-03T16:37:47.759Z",
+  "_deploy_trigger": "mqcnao"
 }
